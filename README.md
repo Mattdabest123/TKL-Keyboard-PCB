@@ -99,6 +99,10 @@ Connector, static protection and a buffer so the numpad can be attached while th
 
 The board is 353 × 129 mm with 4 layers: signals, ground, 3.3 V, signals. All the surface-mount parts are on the bottom, except the light sensor and its capacitor.
 
+**The board open in KiCad**
+
+![KB84 main board in the KiCad PCB Editor](images/pcb/kicad-pcb-editor.png)
+
 **Finished board, top and bottom**
 
 ![Top of the KB84 main board](images/main-board-top.png)
