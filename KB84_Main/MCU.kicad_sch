@@ -157,7 +157,7 @@
 (symbol (lib_id "KB84:SWD 1x5") (at 208.28 35.56 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 48905dda-c4b9-40b6-86b9-db074ab7f81b)
  (property "Reference" "J_SWD1" (at 208.28 29.21 0) (effects (font (size 1.27 1.27))))
  (property "Value" "SWD 1x5" (at 208.28 41.91 0) (effects (font (size 1.27 1.27))))
- (property "Footprint" "KB84:Header_1x05" (at 208.28 35.56 0) (effects (font (size 1.27 1.27)) hide))
+ (property "Footprint" "KB84:Header_1x05_Bottom" (at 208.28 35.56 0) (effects (font (size 1.27 1.27)) hide))
  (property "Datasheet" "" (at 208.28 35.56 0) (effects (font (size 1.27 1.27)) hide))
  (property "LCSC" "" (at 208.28 35.56 0) (effects (font (size 1.27 1.27)) hide))
  (pin "1" (uuid adf7377f-04c3-426e-88b1-e2736b313b1a)) (pin "2" (uuid bea2aecd-2da6-4835-b40e-3e6e1b0cf710)) (pin "3" (uuid cdba6af0-a2d1-484e-a7d0-7020c28e124a)) (pin "4" (uuid e83f0e9d-9816-4b55-8319-6e333b2a13e4)) (pin "5" (uuid c20aa11f-7f3e-4792-baa2-b523828992c8)) (instances (project "KB84_Main" (path "/f40267c3-fa5e-4d05-bbca-dceb318cd720/351db78f-ede1-49cc-8f3c-a9faf8f8600f" (reference "J_SWD1") (unit 1)))))

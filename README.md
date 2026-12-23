@@ -195,7 +195,7 @@ To open the design, use KiCad 7 or newer and open `KB84_Main/KB84_Main.kicad_pro
 
 - [x] Main board schematic
 - [x] Main board layout and routing
-- [ ] Final electrical and design rule checks in KiCad 10
+- [x] Electrical (ERC) and design rule (DRC) checks in KiCad 10: 0 errors, 0 unconnected
 - [ ] Order and test the main board
 - [ ] USB-C board, numpad and numpad port
 - [ ] ZMK firmware

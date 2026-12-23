@@ -2,7 +2,7 @@
   (layer "F.Cu")
   (descr "Footprint for Cherry MX style switches")
   (tags "cherry mx switch")
-  (attr through_hole exclude_from_pos_files exclude_from_bom)
+  (attr through_hole exclude_from_pos_files)
   (fp_text reference "REF**" (at 0 3.175) (layer "Dwgs.User") hide
       (effects (font (size 1 1) (thickness 0.15)))
     (tstamp 60628c1f-f7b2-4a4b-be6f-62bc1a819432)
