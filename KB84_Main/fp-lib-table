@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "KB84")(type "KiCad")(uri "${KIPRJMOD}/KB84.pretty")(options "")(descr "Footprints for this keyboard"))
+)
