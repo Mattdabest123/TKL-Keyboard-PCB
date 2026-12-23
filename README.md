@@ -104,6 +104,8 @@ The board is 353 × 129 mm with 4 layers: signals, ground, 3.3 V, signals. All t
 ![Top of the KB84 main board](images/main-board-top.png)
 ![Bottom of the KB84 main board](images/main-board-bottom.png)
 
+In the wiring pictures, the solid color is ground copper. The bare strip at the top left is left empty on purpose, because metal there would block the wireless antenna.
+
 **Top copper wiring**
 
 ![Top copper layer](images/pcb/top-copper.png)
