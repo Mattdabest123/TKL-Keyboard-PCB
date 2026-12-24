@@ -198,6 +198,25 @@ The firmware is being developed in **VS Code** with **Claude Code**, Anthropic's
 
 Claude Code works from [`firmware/KB84_firmware_prompt.md`](firmware/KB84_firmware_prompt.md), which describes the hardware, pin map, key and LED layout, shortcuts and milestones. The main board comes first. The USB board, numpad, fingerprint sensor and 2.4 GHz dongle come later.
 
+### How the tools are used
+
+| Tool | Job |
+|---|---|
+| **VS Code** | The editor: holds the project files, shows each code change, and has the terminal for building and flashing |
+| **Claude Code** | Runs inside VS Code: reads the prompt and the board data, writes the code, runs builds and fixes errors |
+| **ZMK** | The keyboard firmware that the KB84 code is built on |
+| **Raspberry Pi Pico 2 W** | The programmer that loads the firmware onto the keyboard |
+
+The plan for each milestone:
+
+1. **Plan:** Claude Code reads the prompt and proposes a plan. Matthew reviews it before any code is written.
+2. **Write:** Claude Code writes the code, and the changes are reviewed in VS Code.
+3. **Build and check:** Claude Code compiles the firmware and runs a script that compares all 84 keys and LEDs with the PCB's own data.
+4. **Flash and test:** Matthew loads it onto the real board and tests it.
+5. **Fix:** test results and logs go back to Claude Code, and the steps repeat until the milestone works.
+
+Steps 1 to 3 can be done before the board arrives. Steps 4 and 5 need the real board.
+
 No firmware code has been published yet, and nothing has been tested on hardware.
 
 ## Progress
