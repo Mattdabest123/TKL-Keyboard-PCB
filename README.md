@@ -186,6 +186,7 @@ These are all the parts on the main board. The same list, without the stabilizer
 | [`KB84_Main/fab/schematic.pdf`](KB84_Main/fab/schematic.pdf) | Schematic you can read without KiCad |
 | [`KB84_Main/fab/`](KB84_Main/fab) | Gerbers, parts lists (BOM) and placement files (CPL) |
 | [`paper_fit_check_1to1.pdf`](KB84_Main/fab/paper_fit_check_1to1.pdf) | Full-size paper print for checking that parts fit |
+| [`firmware/KB84_firmware_prompt.md`](firmware/KB84_firmware_prompt.md) | Firmware brief for Claude Code: pin map, key and LED table, keymap and milestones. No firmware code yet |
 
 The `_first_test` parts list and placement file leave out most of the add-on parts, for testing the main board by itself.
 
