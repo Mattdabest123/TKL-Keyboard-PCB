@@ -192,6 +192,14 @@ The `_first_test` parts list and placement file leave out most of the add-on par
 
 To open the design, use KiCad 7 or newer and open `KB84_Main/KB84_Main.kicad_pro`.
 
+## Firmware development
+
+The firmware is being developed in **VS Code** with **Claude Code**, Anthropic's AI coding tool. It will be based on [ZMK](https://zmk.dev), an open-source wireless keyboard firmware.
+
+Claude Code works from [`firmware/KB84_firmware_prompt.md`](firmware/KB84_firmware_prompt.md), which describes the hardware, pin map, key and LED layout, shortcuts and milestones. The main board comes first. The USB board, numpad, fingerprint sensor and 2.4 GHz dongle come later.
+
+No firmware code has been published yet, and nothing has been tested on hardware.
+
 ## Progress
 
 - [x] Main board schematic
@@ -199,7 +207,7 @@ To open the design, use KiCad 7 or newer and open `KB84_Main/KB84_Main.kicad_pro
 - [x] Electrical (ERC) and design rule (DRC) checks in KiCad 10: 0 errors, 0 unconnected
 - [ ] Order and test the main board
 - [ ] USB-C board, numpad and numpad port
-- [ ] ZMK firmware
+- [ ] ZMK firmware (VS Code + Claude Code)
 - [ ] Case
 - [ ] Backlight web app
 
