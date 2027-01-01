@@ -187,6 +187,7 @@ These are all the parts on the main board. The same list, without the stabilizer
 | [`KB84_Main/fab/`](KB84_Main/fab) | Gerbers, parts lists (BOM) and placement files (CPL) |
 | [`paper_fit_check_1to1.pdf`](KB84_Main/fab/paper_fit_check_1to1.pdf) | Full-size paper print for checking that parts fit |
 | [`firmware/KB84_firmware_prompt.md`](firmware/KB84_firmware_prompt.md) | Firmware brief for Claude Code: pin map, key and LED table, keymap and milestones. No firmware code yet |
+| [`case/`](case) | 3D case: STEP, print files and switch plate |
 
 The `_first_test` parts list and placement file leave out most of the add-on parts, for testing the main board by itself.
 
@@ -219,6 +220,24 @@ Steps 1 to 3 can be done before the board arrives. Steps 4 and 5 need the real b
 
 No firmware code has been published yet, and nothing has been tested on hardware.
 
+## Case (first version)
+
+![KB84 case: front, back and exploded view](case/KB84_Case_preview.png)
+
+A 3D-printable, gasket-mounted case built around the real board files. It measures 375 x 177 mm, is 21 mm tall at the front and 36.5 mm at the back, and tilts 5 degrees. It has openings for USB-C, both slide switches, the screen, a fingerprint sensor and the programming header.
+
+| File | Use |
+|---|---|
+| [`KB84_Case.step`](case/KB84_Case.step) | Editable case parts for Fusion 360 or other CAD programs |
+| [`KB84_Full_Assembly_Reference.step`](case/KB84_Full_Assembly_Reference.step) | The same case with simplified boards, switches, keycaps and battery inside |
+| `Print_*.stl` | Print files. The case is split into 4 pieces for a 220 x 220 mm bed, plus a plug for the sensor hole |
+| [`Switch_Plate_1.5mm.dxf`](case/Switch_Plate_1.5mm.dxf) | Switch plate to cut from 1.5 mm FR4 or polycarbonate |
+| [`case_source.py`](case/case_source.py) | CadQuery script that generates the model |
+
+Hardware: 12 M3 x 10 screws, 12 M3 heat-set inserts, 2 M2 screws and 3 mm foam strips. Use plastic, not metal, so Bluetooth isn't blocked.
+
+> **Not test-fitted yet.** It passed collision checks in CAD, but the connectors, battery and screen are modelled as simple blocks. Measure the real boards before printing. There is no numpad connector in this version.
+
 ## Progress
 
 - [x] Main board schematic
@@ -227,7 +246,7 @@ No firmware code has been published yet, and nothing has been tested on hardware
 - [ ] Order and test the main board
 - [ ] USB-C board, numpad and numpad port
 - [ ] ZMK firmware (VS Code + Claude Code)
-- [ ] Case
+- [ ] Case (first 3D model done, not printed or test-fitted)
 - [ ] Backlight web app
 
 ## Safety
