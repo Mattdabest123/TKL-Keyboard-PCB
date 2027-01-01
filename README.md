@@ -6,7 +6,20 @@ KB84 is a custom **84-key wireless TKL mechanical keyboard**, designed in KiCad.
 
 > **Status: work in progress.** The main board is designed and routed, but it hasn't been manufactured or tested yet. The firmware isn't written yet. Please don't order this board until it has been proven to work.
 
-**Jump to:** [Features](#features) · [How it works](#how-it-works) · [Schematic](#schematic) · [PCB layout](#pcb-layout) · [Parts list](#parts-list) · [Files](#whats-in-this-repo) · [Progress](#progress)
+**Jump to:** [Skills I learned](#skills-i-learned) · [Features](#features) · [How it works](#how-it-works) · [Schematic](#schematic) · [PCB layout](#pcb-layout) · [Parts list](#parts-list) · [Files](#whats-in-this-repo) · [Progress](#progress)
+
+## Skills I learned
+
+| Skill | What I did |
+|---|---|
+| **Hardware requirements and system design** | Defined the product: 84 keys, Bluetooth and USB-C, battery power, per-key backlight and add-on connectors |
+| **PCB design verification (KiCad)** | Ran the electrical (ERC) and design rule (DRC) checks in KiCad 10 and followed the results through to 0 errors and 0 unconnected items |
+| **Design for manufacturing** | Worked through a board assembly quote using Gerber, BOM and placement files, checking part numbers, stock, cost and substitutes |
+| **Digital interfaces (SPI, I2C, GPIO)** | Learned how three shift registers on SPI scan 84 keys with few pins, and how I2C controls the LED driver |
+| **Battery and power circuits** | Learned how the charger, power switching and 3.3 V regulator work together to run the board from USB or a battery |
+| **Technical documentation** | Published the schematic, layout images, parts list and safety notes so others can review the design |
+
+Claude, an AI assistant, generated the KiCad schematic, layout and case model from my requirements. I directed the design and ran the final checks.
 
 ## Features
 
